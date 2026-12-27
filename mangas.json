@@ -1,0 +1,4579 @@
+{
+    "data": [
+        {
+            "alternative_titles": [],
+            "author": "Kentarou Miura",
+            "chapters": null,
+            "characters": [
+                {
+                    "abilities": [
+                        "Combat a l'epee",
+                        "Commandement",
+                        "Tactique militaire"
+                    ],
+                    "age": null,
+                    "description": "Guerriere et membre de la Troupe du Faucon, experimentee dans le combat et le commandement.",
+                    "height": null,
+                    "id": 1,
+                    "image": null,
+                    "name": "Casca",
+                    "role": "Personnage principal"
+                },
+                {
+                    "abilities": [],
+                    "age": null,
+                    "description": null,
+                    "height": null,
+                    "id": 2,
+                    "image": null,
+                    "name": "Farnese de Vandimion",
+                    "role": "main"
+                },
+                {
+                    "abilities": [],
+                    "age": null,
+                    "description": null,
+                    "height": null,
+                    "id": 3,
+                    "image": null,
+                    "name": "Griffith",
+                    "role": "main"
+                },
+                {
+                    "abilities": [
+                        "Combat a l'epee",
+                        "Force physique",
+                        "Endurance"
+                    ],
+                    "age": null,
+                    "description": "Guerrier solitaire maniant une immense epee et affrontant des creatures demoniaques.",
+                    "height": null,
+                    "id": 4,
+                    "image": null,
+                    "name": "Guts",
+                    "role": "Protagoniste"
+                },
+                {
+                    "abilities": [],
+                    "age": null,
+                    "description": null,
+                    "height": null,
+                    "id": 5,
+                    "image": null,
+                    "name": "Isidro",
+                    "role": "main"
+                }
+            ],
+            "genres": [
+                "Action",
+                "Adventure",
+                "Drama",
+                "Supernatural",
+                "Fantasy",
+                "Horror",
+                "Psychological",
+                "Military",
+                "Demons",
+                "Philosophical",
+                "Tragedy"
+            ],
+            "kitsu_id": "8",
+            "mal_id": 2,
+            "mangadex_id": "801513ba-a712-498c-8f57-cae55b38cc92",
+            "mangadex_source": "https://mangadex.org/title/801513ba-a712-498c-8f57-cae55b38cc92",
+            "mangadex_verified": true,
+            "media": {
+                "audio": "assets/audio/test_audio.wav",
+                "cover": "assets/images/berserk.jpg",
+                "cover_url": "https://media.kitsu.app/manga/8/poster_image/67d602c20d1bf0eeb43e1a363c59ed5b.jpg",
+                "trailer": "assets/videos/berserk.mp4",
+                "trailer_url": "https://www.glenat.com/video/trailer-berserk-prestige/"
+            },
+            "original_title": "ベルセルク",
+            "publication_date": "1989-08-25",
+            "score": 9.47,
+            "source": "https://kitsu.app/api/edge/manga/8",
+            "status": "Publishing",
+            "synopsis": "Guts, un guerrier solitaire, traverse un monde medieval sombre peuple de creatures demoniaques. Il lutte pour survivre et affronter son destin.",
+            "synopsis_source": "https://mangadex.org/title/801513ba-a712-498c-8f57-cae55b38cc92",
+            "title": "Berserk"
+        },
+        {
+            "alternative_titles": [
+                "JoJo's Bizarre Adventure Part 7: Steel Ball Run"
+            ],
+            "author": "Hirohiko Araki",
+            "chapters": 96,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Diego Brando",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Johnny Joestar",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Lucy Steel",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Funny Valentine",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Gyro Zeppeli",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Mystery",
+                "Supernatural",
+                "Horror",
+                "Thriller",
+                "Historical"
+            ],
+            "kitsu_id": "3625",
+            "mal_id": 1706,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_1706.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/3625/original.jpg",
+                "trailer": null
+            },
+            "original_title": "ジョジョの奇妙な冒険 Part7 STEEL BALL RUN",
+            "publication_date": "2004-01-19",
+            "score": 9.32,
+            "source": "https://kitsu.app/api/edge/manga/3625",
+            "status": "Finished",
+            "synopsis": "Johnny Joestar et Gyro Zeppeli participent à une course équestre à travers les États-Unis, où se joue un mystérieux complot.",
+            "title": "JoJo Part 7: Steel Ball Run"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Takehiko Inoue, Eiji Yoshikawa",
+            "chapters": 327,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Matahachi Honiden",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Musashi Miyamoto",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Kojirou Sasaki",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Drama",
+                "Historical",
+                "Samurai",
+                "Psychological",
+                "Tragedy"
+            ],
+            "kitsu_id": "1482",
+            "mal_id": 656,
+            "mangadex_id": "d1a9fdeb-f713-407f-960c-8326b586e6fd",
+            "mangadex_source": "https://mangadex.org/title/d1a9fdeb-f713-407f-960c-8326b586e6fd",
+            "mangadex_verified": true,
+            "manual_fields": [
+                "synopsis",
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_656.jpg",
+                "cover_url": "https://media.kitsu.app/manga/1482/poster_image/3f5fe7292c0e7a87be2053cb7aa38d2c.jpg",
+                "trailer": null
+            },
+            "original_title": "バガボンド",
+            "publication_date": "1999-03-23",
+            "score": 9.26,
+            "source": "https://kitsu.app/api/edge/manga/1482",
+            "status": "Hiatus",
+            "synopsis": "Musashi Miyamoto cherche à devenir un maître du sabre et découvre le sens de la force.",
+            "synopsis_source": "https://mangadex.org/title/d1a9fdeb-f713-407f-960c-8326b586e6fd",
+            "title": "Vagabond"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Eiichiro Oda",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Brook",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Franky",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Jinbe",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Luffy Monkey D.",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Nami",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Comedy",
+                "Fantasy",
+                "Super Power",
+                "Friendship"
+            ],
+            "kitsu_id": "38",
+            "mal_id": 13,
+            "manual_fields": [
+                "synopsis",
+                "genres"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_13.jpg",
+                "cover_url": "https://media.kitsu.app/manga/38/poster_image/85c98b3ebfea8a1cfe8c8f837b6b5fc8.jpg",
+                "trailer": null
+            },
+            "original_title": "ONE PIECE",
+            "publication_date": "1997-07-22",
+            "score": 9.22,
+            "source": "https://kitsu.app/api/edge/manga/38",
+            "status": "Publishing",
+            "synopsis": "Luffy et son équipage parcourent les mers à la recherche du trésor One Piece.",
+            "title": "One Piece"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Naoki Urasawa",
+            "chapters": 162,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Anna Liebert",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Johan Liebert",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Kenzou Tenma",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Mystery",
+                "Psychological",
+                "Thriller"
+            ],
+            "kitsu_id": "4",
+            "mal_id": 1,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_1.jpg",
+                "cover_url": "https://media.kitsu.app/manga/4/poster_image/ff09ab66593cfb99d47d27fafec9cf0f.jpg",
+                "trailer": null
+            },
+            "original_title": "MONSTER",
+            "publication_date": "1994-12-05",
+            "score": 9.15,
+            "source": "https://kitsu.app/api/edge/manga/4",
+            "status": "Finished",
+            "synopsis": "Le chirurgien Kenzo Tenma poursuit un ancien patient devenu un dangereux criminel.",
+            "title": "Monster"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Takehiko Inoue",
+            "chapters": 276,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Takenori Akagi",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Hisashi Mitsui",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Ryota Miyagi",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Kaede Rukawa",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Hanamichi Sakuragi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Drama",
+                "Sports",
+                "School"
+            ],
+            "kitsu_id": "133",
+            "mal_id": 51,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_51.jpg",
+                "cover_url": "https://media.kitsu.app/manga/133/poster_image/e2dd512446be6f49b809eb260d152a08.jpg",
+                "trailer": null
+            },
+            "original_title": "SLAM DUNK",
+            "publication_date": "1990-09-18",
+            "score": 9.08,
+            "source": "https://kitsu.app/api/edge/manga/133",
+            "status": "Finished",
+            "synopsis": "Hanamichi Sakuragi rejoint une équipe de basket et découvre sa passion pour ce sport.",
+            "title": "Slam Dunk"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Makoto Yukimura",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Askeladd",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Canute",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Thorfinn",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Drama",
+                "Thriller",
+                "Historical"
+            ],
+            "kitsu_id": "1456",
+            "mal_id": 642,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_642.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/1456/original.jpg",
+                "trailer": null
+            },
+            "original_title": "ヴィンランド・サガ",
+            "publication_date": "2005-07-15",
+            "score": 9.06,
+            "source": "https://kitsu.app/api/edge/manga/1456",
+            "status": "Finished",
+            "synopsis": "Thorfinn grandit au milieu des guerres vikings et cherche une autre manière de vivre.",
+            "title": "Vinland Saga"
+        },
+        {
+            "alternative_titles": [
+                "Hagane no Renkinjutsushi"
+            ],
+            "author": "Hiromu Arakawa",
+            "chapters": 116,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Edward Elric",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Alphonse Elric",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Comedy",
+                "Drama",
+                "Military"
+            ],
+            "kitsu_id": "66",
+            "mal_id": 25,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_25.png",
+                "cover_url": "https://media.kitsu.app/manga/66/poster_image/41144631a5310fb30f82e8be3e405239.png",
+                "trailer": null
+            },
+            "original_title": "鋼の錬金術師",
+            "publication_date": "2001-07-12",
+            "score": 9.03,
+            "source": "https://kitsu.app/api/edge/manga/66",
+            "status": "Finished",
+            "synopsis": "Deux frères alchimistes cherchent à retrouver leurs corps après une expérience interdite.",
+            "title": "Fullmetal Alchemist"
+        },
+        {
+            "alternative_titles": [
+                "Goodnight Punpun"
+            ],
+            "author": "Inio Asano",
+            "chapters": 147,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Punpun Onodera",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Aiko Tanaka",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Slice of Life",
+                "Psychological"
+            ],
+            "kitsu_id": "9964",
+            "mal_id": 4632,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_4632.png",
+                "cover_url": "https://media.kitsu.app/manga/9964/poster_image/460f1a9f9a215a1fdf0d92efc8411e26.png",
+                "trailer": null
+            },
+            "original_title": "おやすみプンプン",
+            "publication_date": "2007-03-15",
+            "score": 9.01,
+            "source": "https://kitsu.app/api/edge/manga/9964",
+            "status": "Finished",
+            "synopsis": "Punpun traverse une adolescence difficile, entre solitude, amour et désillusions.",
+            "title": "Oyasumi Punpun"
+        },
+        {
+            "alternative_titles": [
+                "Grand Blue Dreaming"
+            ],
+            "author": "Kenji Inoue, Kimitake Yoshioka",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Kouhei Imamura",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Iori Kitahara",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Chisa Kotegawa",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Aina Yoshiwara",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Slice of Life"
+            ],
+            "kitsu_id": "30463",
+            "mal_id": 70345,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_70345.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/30463/original.jpg",
+                "trailer": null
+            },
+            "original_title": "ぐらんぶる",
+            "publication_date": "2014-04-07",
+            "score": 9.03,
+            "source": "https://kitsu.app/api/edge/manga/30463",
+            "status": "Publishing",
+            "synopsis": "Iori découvre la vie universitaire et un club de plongée particulièrement turbulent.",
+            "title": "Grand Blue"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yasuhisa Hara",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Diao He Liao",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Qiang Lei",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Xin Li",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Zheng Ying",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Drama",
+                "Thriller",
+                "Historical",
+                "Military"
+            ],
+            "kitsu_id": "3480",
+            "mal_id": 16765,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_16765.png",
+                "cover_url": "https://media.kitsu.app/manga/3480/poster_image/6df0e43e5412a6a7913ba79dd913d4ea.png",
+                "trailer": null
+            },
+            "original_title": "キングダム",
+            "publication_date": "2006-01-26",
+            "score": 9.0,
+            "source": "https://kitsu.app/api/edge/manga/3480",
+            "status": "Publishing",
+            "synopsis": "Xin rêve de devenir un grand général pendant les guerres de la Chine antique.",
+            "title": "Kingdom"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Naoki Urasawa",
+            "chapters": 249,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Kenji Endo",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Kanna Endo",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Friend",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Sci-Fi",
+                "Mystery",
+                "Psychological",
+                "Historical"
+            ],
+            "kitsu_id": "12",
+            "mal_id": 3,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_3.jpg",
+                "cover_url": "https://media.kitsu.app/manga/12/poster_image/eea2c84ed054f1fd77e55a8b74da7a88.jpg",
+                "trailer": null
+            },
+            "original_title": "20世紀少年",
+            "publication_date": "1999-09-27",
+            "score": 8.95,
+            "source": "https://kitsu.app/api/edge/manga/12",
+            "status": "Finished",
+            "synopsis": "Kenji et ses amis affrontent une organisation liée à leurs jeux d'enfance.",
+            "title": "20th Century Boys"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Tohru Fujisawa",
+            "chapters": 208,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Miyabi Aizawa",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Azusa Fuyutsuki",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Urumi Kanzaki",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Yoshito Kikuchi",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Kunio Murai",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Drama",
+                "School",
+                "Ecchi"
+            ],
+            "kitsu_id": "766",
+            "mal_id": 336,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_336.png",
+                "cover_url": "https://media.kitsu.app/manga/766/poster_image/92eb75ae3f456d849ee2c740c4898266.png",
+                "trailer": null
+            },
+            "original_title": "GTO",
+            "publication_date": "1997-05-16",
+            "score": 8.88,
+            "source": "https://kitsu.app/api/edge/manga/766",
+            "status": "Finished",
+            "synopsis": "Un ancien voyou devient professeur et tente de gagner la confiance de ses élèves.",
+            "title": "GTO: Great Teacher Onizuka"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Takehiko Inoue",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Tomomi Nomiya",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Hisanobu Takahashi",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Kiyoharu Togawa",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Sports",
+                "Psychological"
+            ],
+            "kitsu_id": "1484",
+            "mal_id": 657,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_657.jpg",
+                "cover_url": "https://media.kitsu.app/manga/1484/poster_image/8f79d49ea0141528ce62762292f788fa.jpg",
+                "trailer": null
+            },
+            "original_title": "リアル",
+            "publication_date": "1999-11-11",
+            "score": 8.96,
+            "source": "https://kitsu.app/api/edge/manga/1484",
+            "status": "Publishing",
+            "synopsis": "Trois jeunes hommes affrontent leurs difficultés personnelles autour du basket et du handicap.",
+            "title": "Real"
+        },
+        {
+            "alternative_titles": [
+                "March Comes in Like a Lion"
+            ],
+            "author": "Chika Umino",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Momo Kawamoto",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Hinata Kawamoto",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Akari Kawamoto",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Rei Kiriyama",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Slice of Life",
+                "Thriller",
+                "Game"
+            ],
+            "kitsu_id": "2704",
+            "mal_id": 1224,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_1224.jpg",
+                "cover_url": "https://media.kitsu.app/manga/2704/poster_image/7f63a520533ebb1fa54f3faef2f9a5ac.jpg",
+                "trailer": null
+            },
+            "original_title": "3月のライオン",
+            "publication_date": "2007-07-13",
+            "score": 8.92,
+            "source": "https://kitsu.app/api/edge/manga/2704",
+            "status": "Publishing",
+            "synopsis": "Un jeune joueur professionnel de shogi apprend à sortir de son isolement.",
+            "title": "3-gatsu no Lion"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Kiyohiko Azuma",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Yotsuba Koiwai",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Yousuke Koiwai",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Slice of Life"
+            ],
+            "mal_id": 104,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_104.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30104-sUVzNlTWZ5cu.jpg",
+                "trailer": null
+            },
+            "original_title": "よつばと！",
+            "publication_date": "2003",
+            "score": 8.89,
+            "status": "Publishing",
+            "synopsis": "Yotsuba découvre les petits plaisirs du quotidien avec son père et ses voisins.",
+            "title": "Yotsuba to!"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Asao Takamori, Tetsuya Chiba",
+            "chapters": 171,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Joe Yabuki",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Toru Rikiishi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Sports",
+                "Drama"
+            ],
+            "mal_id": 1303,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_1303.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx31303-l21HJn9AXl7w.jpg",
+                "trailer": null
+            },
+            "original_title": "あしたのジョー",
+            "publication_date": "1968",
+            "score": 8.94,
+            "status": "Finished",
+            "synopsis": "Un jeune marginal trouve dans la boxe une raison de se dépasser.",
+            "title": "Ashita no Joe"
+        },
+        {
+            "alternative_titles": [
+                "Land of the Lustrous"
+            ],
+            "author": "Haruko Ichikawa",
+            "chapters": 108,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Phosphophyllite",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Sci-Fi",
+                "Fantasy"
+            ],
+            "kitsu_id": "24211",
+            "mal_id": 44489,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_44489.jpg",
+                "cover_url": "https://media.kitsu.app/manga/24211/poster_image/d143fd36d5bb3ab8f21a0d9b034ff533.jpg",
+                "trailer": null
+            },
+            "original_title": "宝石の国",
+            "publication_date": "2012-10-25",
+            "score": 8.96,
+            "source": "https://kitsu.app/api/edge/manga/24211",
+            "status": "Finished",
+            "synopsis": "Phosphophyllite cherche sa place parmi des êtres minéraux menacés par les habitants de la Lune.",
+            "title": "Houseki no Kuni"
+        },
+        {
+            "alternative_titles": [
+                "The Fragrant Flower Blooms With Dignity"
+            ],
+            "author": "Saka Mikami",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Rintaro Tsumugi",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Kaoruko Waguri",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Romance",
+                "School"
+            ],
+            "kitsu_id": "63153",
+            "mal_id": 144267,
+            "manual_fields": [
+                "synopsis",
+                "author",
+                "genres",
+                "characters"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_144267.jpg",
+                "cover_url": "https://media.kitsu.app/manga/63153/poster_image/b6bb5a6ef668efbc01982c76781f036f.jpg",
+                "trailer": null
+            },
+            "original_title": "薫る花は凛と咲く",
+            "publication_date": "2021-10-21",
+            "score": 8.88,
+            "source": "https://kitsu.app/api/edge/manga/63153",
+            "status": "Publishing",
+            "synopsis": "Rintaro et Kaoruko se rapprochent malgré les rivalités entre leurs établissements scolaires.",
+            "title": "Kaoru Hana wa Rin to Saku"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Akutami Gege",
+            "chapters": 271,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Satoru Gojou",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Yuta Okkotsu",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Suguru Getou",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Megumi Fushiguro",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Yuji Itadori",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Supernatural",
+                "Fantasy",
+                "Demons"
+            ],
+            "kitsu_id": "40815",
+            "mal_id": 113138,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_113138.png",
+                "cover_url": "https://media.kitsu.app/manga/40815/poster_image/ae8c69e2b7c147bfc38de1ec07a879a2.png",
+                "trailer": null
+            },
+            "original_title": "呪術廻戦",
+            "publication_date": "2018-03-05",
+            "score": 8.52,
+            "source": "https://kitsu.app/api/edge/manga/40815",
+            "status": "Finished",
+            "synopsis": "Yuji Itadori rejoint des exorcistes pour combattre des malédictions.",
+            "title": "Jujutsu Kaisen"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Tatsuki Fujimoto",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Denji",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Makima",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Power",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Aki Hayakawa",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Horror",
+                "Supernatural"
+            ],
+            "kitsu_id": "54139",
+            "mal_id": 116778,
+            "manual_fields": [
+                "synopsis",
+                "author",
+                "genres"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_116778.jpg",
+                "cover_url": "https://media.kitsu.app/manga/54139/poster_image/0e1fd07d0df5d9187b84b16128438382.jpg",
+                "trailer": null
+            },
+            "original_title": "チェンソーマン",
+            "publication_date": "2018-12-03",
+            "score": 8.71,
+            "source": "https://kitsu.app/api/edge/manga/54139",
+            "status": "Finished",
+            "synopsis": "Denji fusionne avec son compagnon démon et devient chasseur de démons.",
+            "title": "Chainsaw Man"
+        },
+        {
+            "alternative_titles": [
+                "Frieren: Beyond Journey’s End"
+            ],
+            "author": "Kanehito Yamada, Tsukasa Abe",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Frieren",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Fern",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Stark",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Adventure",
+                "Fantasy",
+                "Drama"
+            ],
+            "kitsu_id": "56355",
+            "mal_id": 126287,
+            "manual_fields": [
+                "synopsis",
+                "author",
+                "genres",
+                "characters"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_126287.png",
+                "cover_url": "https://media.kitsu.app/manga/56355/poster_image/3886a7418a6843770baacca5e00cf70b.png",
+                "trailer": null
+            },
+            "original_title": "葬送のフリーレン",
+            "publication_date": "2020-04-28",
+            "score": 8.84,
+            "source": "https://kitsu.app/api/edge/manga/56355",
+            "status": "Publishing",
+            "synopsis": "Une elfe magicienne entreprend un voyage pour mieux comprendre les humains après la mort de ses compagnons.",
+            "title": "Sousou no Frieren"
+        },
+        {
+            "alternative_titles": [
+                "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen"
+            ],
+            "author": "Aka Akasaka",
+            "chapters": 281,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Chika Fujiwara",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Yuu Ishigami",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Kaguya Shinomiya",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Miyuki Shirogane",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Romance",
+                "Psychological",
+                "School"
+            ],
+            "kitsu_id": "35896",
+            "mal_id": 90125,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_90125.jpg",
+                "cover_url": "https://media.kitsu.app/manga/35896/poster_image/9f6c739de5a55541a3f892bf81f81a73.jpeg",
+                "trailer": null
+            },
+            "original_title": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～",
+            "publication_date": "2015-05-19",
+            "score": 8.91,
+            "source": "https://kitsu.app/api/edge/manga/35896",
+            "status": "Finished",
+            "synopsis": "Deux élèves brillants tentent de pousser l'autre à avouer ses sentiments.",
+            "title": "Kaguya-sama: Love is War"
+        },
+        {
+            "alternative_titles": [
+                "L'Attaque des Titans"
+            ],
+            "author": "Hajime Isayama",
+            "chapters": 139,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Mikasa Ackerman",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Armin Arlert",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Eren Yeager",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Drama",
+                "Mystery",
+                "Supernatural",
+                "Fantasy",
+                "Horror",
+                "Super Power"
+            ],
+            "kitsu_id": "14916",
+            "mal_id": 23390,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_23390.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/14916/original.jpg",
+                "trailer": null
+            },
+            "original_title": "進撃の巨人",
+            "publication_date": "2009-09-09",
+            "score": 8.55,
+            "source": "https://kitsu.app/api/edge/manga/14916",
+            "status": "Finished",
+            "synopsis": "Des jeunes soldats affrontent des titans et découvrent les secrets de leur monde.",
+            "title": "Shingeki no Kyojin"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Takeshi Obata, Tsugumi Ohba",
+            "chapters": 108,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "L Lawliet",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Ryuk",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Light Yagami",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Mystery",
+                "Supernatural",
+                "Psychological"
+            ],
+            "kitsu_id": "57",
+            "mal_id": 21,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_21.jpg",
+                "cover_url": "https://media.kitsu.app/manga/57/poster_image/929bc0fc50040d5b59a7a6794bfa62bb.jpg",
+                "trailer": null
+            },
+            "original_title": "DEATH NOTE",
+            "publication_date": "2003-12-01",
+            "score": 8.69,
+            "source": "https://kitsu.app/api/edge/manga/57",
+            "status": "Finished",
+            "synopsis": "Un lycéen trouve un carnet surnaturel et attire l'attention d'un détective.",
+            "title": "Death Note"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yoshihiro Togashi",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Gon Freecss",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Kurapika",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Leorio Paladiknight",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Killua Zoldyck",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Fantasy",
+                "Psychological",
+                "Super Power"
+            ],
+            "kitsu_id": "68",
+            "mal_id": 26,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_26.webp",
+                "cover_url": "https://media.kitsu.app/manga/68/poster_image/91e8229dd9e1df0b1ed5b14fe3668013.webp",
+                "trailer": null
+            },
+            "original_title": "HUNTER×HUNTER",
+            "publication_date": "1998-03-03",
+            "score": 8.75,
+            "source": "https://kitsu.app/api/edge/manga/68",
+            "status": "Publishing",
+            "synopsis": "Gon devient Hunter pour retrouver son père et rencontre de nouveaux amis.",
+            "title": "Hunter x Hunter"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yusuke Murata, ONE",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Genos",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Saitama",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Sci-Fi",
+                "Supernatural",
+                "Super Power",
+                "Parody"
+            ],
+            "kitsu_id": "24147",
+            "mal_id": 44347,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_44347.jpg",
+                "cover_url": "https://media.kitsu.app/manga/24147/poster_image/ec4d6e5919f287f7f11ea2625efec4bd.jpg",
+                "trailer": null
+            },
+            "original_title": "ワンパンマン",
+            "publication_date": "2012-06-14",
+            "score": 8.74,
+            "source": "https://kitsu.app/api/edge/manga/24147",
+            "status": "Publishing",
+            "synopsis": "Saitama, un héros capable de vaincre ses adversaires en un coup, cherche un véritable défi.",
+            "title": "One Punch-Man"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Sui Ishida",
+            "chapters": 144,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Touka Kirishima",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Ken Kaneki",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Drama",
+                "Mystery",
+                "Supernatural",
+                "Horror",
+                "Psychological",
+                "Thriller"
+            ],
+            "kitsu_id": "7176",
+            "mal_id": 33327,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_33327.jpg",
+                "cover_url": "https://media.kitsu.app/manga/7176/poster_image/64ccebb4f65a491c1affcd44ba10c29c.jpg",
+                "trailer": null
+            },
+            "original_title": "東京喰種トーキョーグール",
+            "publication_date": "2011-09-08",
+            "score": 8.54,
+            "source": "https://kitsu.app/api/edge/manga/7176",
+            "status": "Finished",
+            "synopsis": "Ken Kaneki devient à moitié goule et doit apprendre à vivre entre deux mondes.",
+            "title": "Tokyo Ghoul"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Haruichi Furudate",
+            "chapters": 402,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Shouyou Hinata",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Tobio Kageyama",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Drama",
+                "Sports",
+                "School"
+            ],
+            "kitsu_id": "12619",
+            "mal_id": 35243,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_35243.png",
+                "cover_url": "https://media.kitsu.app/manga/12619/poster_image/3ee8db21b86f757c3b7cadb7a7907509.jpg",
+                "trailer": null
+            },
+            "original_title": "ハイキュー!!",
+            "publication_date": "2012-02-20",
+            "score": 8.86,
+            "source": "https://kitsu.app/api/edge/manga/12619",
+            "status": "Finished",
+            "synopsis": "Hinata poursuit son rêve de devenir un grand joueur de volley-ball.",
+            "title": "Haikyuu!!"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Masashi Kishimoto",
+            "chapters": 700,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Sakura Haruno",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Kakashi Hatake",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Sasuke Uchiha",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Naruto Uzumaki",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Martial Arts",
+                "Super Power"
+            ],
+            "kitsu_id": "35",
+            "mal_id": 11,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_11.jpg",
+                "cover_url": "https://media.kitsu.app/manga/35/poster_image/7f4e275e7e43c5d7cbfe969e9bbe203d.jpg",
+                "trailer": null
+            },
+            "original_title": "NARUTO―ナルト―",
+            "publication_date": "1999-09-21",
+            "score": 8.08,
+            "source": "https://kitsu.app/api/edge/manga/35",
+            "status": "Finished",
+            "synopsis": "Naruto cherche à être reconnu par son village et à devenir Hokage.",
+            "title": "Naruto"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Tite Kubo",
+            "chapters": 705,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Orihime Inoue",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Uryuu Ishida",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Rukia Kuchiki",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Ichigo Kurosaki",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Yasutora Sado",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Supernatural",
+                "Super Power"
+            ],
+            "kitsu_id": "37",
+            "mal_id": 12,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_12.jpg",
+                "cover_url": "https://media.kitsu.app/manga/37/poster_image/922b193bbaea37e453514b9b6e8aa621.jpg",
+                "trailer": null
+            },
+            "original_title": "BLEACH",
+            "publication_date": "2001-08-07",
+            "score": 7.93,
+            "source": "https://kitsu.app/api/edge/manga/37",
+            "status": "Finished",
+            "synopsis": "Ichigo acquiert les pouvoirs d'un shinigami et protège les vivants des esprits hostiles.",
+            "title": "Bleach"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Akira Toriyama",
+            "chapters": 520,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Bulma",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Kuririn",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Piccolo",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Gohan Son",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Gokuu Son",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Comedy",
+                "Sci-Fi",
+                "Martial Arts",
+                "Super Power"
+            ],
+            "kitsu_id": "111",
+            "mal_id": 42,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_42.jpg",
+                "cover_url": "https://media.kitsu.app/manga/111/poster_image/1faec8c7b7dbebd9dd527cbc5214351a.jpg",
+                "trailer": null
+            },
+            "original_title": "ドラゴンボール",
+            "publication_date": "1984-11-20",
+            "score": 8.42,
+            "source": "https://kitsu.app/api/edge/manga/111",
+            "status": "Finished",
+            "synopsis": "Goku parcourt le monde, recherche les boules de cristal et affronte de puissants adversaires.",
+            "title": "Dragon Ball"
+        },
+        {
+            "alternative_titles": [
+                "My Hero Academia"
+            ],
+            "author": "Kouhei Horikoshi",
+            "chapters": 431,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "All Might",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Katsuki Bakugou",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Tenya Iida",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Izuku Midoriya",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Shouto Todoroki",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Super Power",
+                "School"
+            ],
+            "kitsu_id": "26004",
+            "mal_id": 75989,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_75989.jpg",
+                "cover_url": "https://media.kitsu.app/manga/26004/poster_image/5b83b5bebf9feca94a57e789be757e1f.jpg",
+                "trailer": null
+            },
+            "original_title": "僕のヒーローアカデミア",
+            "publication_date": "2014-07-07",
+            "score": 7.96,
+            "source": "https://kitsu.app/api/edge/manga/26004",
+            "status": "Finished",
+            "synopsis": "Izuku Midoriya rêve de devenir un héros dans une société où les super-pouvoirs sont courants.",
+            "title": "Boku no Hero Academia"
+        },
+        {
+            "alternative_titles": [
+                "Demon Slayer: Kimetsu no Yaiba"
+            ],
+            "author": "Koyoharu Gotouge",
+            "chapters": 207,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Zenitsu Agatsuma",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Inosuke Hashibira",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Nezuko Kamado",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Tanjirou Kamado",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Supernatural",
+                "Historical",
+                "Demons"
+            ],
+            "kitsu_id": "37280",
+            "mal_id": 96792,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_96792.jpg",
+                "cover_url": "https://media.kitsu.app/manga/37280/poster_image/c678c08bb1c9f6198c3844c7a1ceb016.jpg",
+                "trailer": null
+            },
+            "original_title": "鬼滅の刃",
+            "publication_date": "2016-02-15",
+            "score": 8.21,
+            "source": "https://kitsu.app/api/edge/manga/37280",
+            "status": "Finished",
+            "synopsis": "Tanjiro devient pourfendeur de démons pour sauver sa sœur Nezuko.",
+            "title": "Kimetsu no Yaiba"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yuuki Tabata",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Asta",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Noelle Silva",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Yuno",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Magic",
+                "Fantasy"
+            ],
+            "kitsu_id": "27527",
+            "mal_id": 86337,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_86337.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/27527/original.jpg",
+                "trailer": null
+            },
+            "original_title": "ブラッククローバー",
+            "publication_date": "2015-02-16",
+            "score": 8.09,
+            "source": "https://kitsu.app/api/edge/manga/27527",
+            "status": "Finished",
+            "synopsis": "Asta, né sans magie, rêve de devenir le plus grand mage de son royaume.",
+            "title": "Black Clover"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Ken Wakui",
+            "chapters": 279,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Takemichi Hanagaki",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Manjiro Sano",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Drama",
+                "Supernatural"
+            ],
+            "mal_id": 104565,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_104565.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx102988-OoVJxQCH6fbR.jpg",
+                "trailer": null
+            },
+            "original_title": "東京卍リベンジャーズ",
+            "publication_date": "2017",
+            "score": 7.78,
+            "status": "Finished",
+            "synopsis": "Takemichi retourne dans son passé pour empêcher la mort de son ancienne petite amie.",
+            "title": "Tokyo Revengers"
+        },
+        {
+            "alternative_titles": [
+                "Yakusoku no Neverland"
+            ],
+            "author": "Posuka Demizu, Kaiu Shirai",
+            "chapters": 181,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Emma",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Norman",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Ray",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Sci-Fi",
+                "Mystery",
+                "Horror"
+            ],
+            "kitsu_id": "38047",
+            "mal_id": 100128,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_100128.png",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/38047/original.png",
+                "trailer": null
+            },
+            "original_title": "約束のネバーランド",
+            "publication_date": "2016-08-01",
+            "score": 8.19,
+            "source": "https://kitsu.app/api/edge/manga/38047",
+            "status": "Finished",
+            "synopsis": "Des enfants découvrent le secret de leur orphelinat et préparent leur fuite.",
+            "title": "The Promised Neverland"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Riichiro Inagaki, Boichi",
+            "chapters": 232,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Tsukasa Shishiou",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Chrome",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Kohaku",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Yuzuriha Ogawa",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Taiju Ooki",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Adventure",
+                "Sci-Fi"
+            ],
+            "kitsu_id": "38860",
+            "mal_id": 103897,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_103897.jpg",
+                "cover_url": "https://media.kitsu.app/manga/38860/poster_image/dc5b11f8ed4923a12e69054bec43c9b8.jpg",
+                "trailer": null
+            },
+            "original_title": "ドクターストーン",
+            "publication_date": "2017-03-06",
+            "score": 8.27,
+            "source": "https://kitsu.app/api/edge/manga/38860",
+            "status": "Finished",
+            "synopsis": "Senku utilise la science pour reconstruire la civilisation après une pétrification mondiale.",
+            "title": "Dr. Stone"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Tatsuya Endo",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Loid Forger",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Yor Forger",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Anya Forger",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy"
+            ],
+            "kitsu_id": "54448",
+            "mal_id": 119161,
+            "manual_fields": [
+                "synopsis",
+                "author",
+                "genres",
+                "characters"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_119161.webp",
+                "cover_url": "https://media.kitsu.app/manga/54448/poster_image/911aa69877306bf9680d99794fa3da45.jpg",
+                "trailer": null
+            },
+            "original_title": "SPY×FAMILY",
+            "publication_date": "2019-03-24",
+            "score": 8.54,
+            "source": "https://kitsu.app/api/edge/manga/54448",
+            "status": "Publishing",
+            "synopsis": "Un espion forme une famille de couverture avec une tueuse à gages et une enfant télépathe.",
+            "title": "Spy x Family"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Aka Akasaka, Mengo Yokoyari",
+            "chapters": 166,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Ai Hoshino",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Aqua Hoshino",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Ruby Hoshino",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Mystery"
+            ],
+            "mal_id": 126146,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_126146.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx117195-r3kf8eF0xkDJ.png",
+                "trailer": null
+            },
+            "original_title": "【推しの子】",
+            "publication_date": "2020",
+            "score": 8.48,
+            "status": "Finished",
+            "synopsis": "Deux enfants liés à une célèbre idole découvrent les coulisses du spectacle.",
+            "title": "Oshi no Ko"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yukinobu Tatsu",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Ken \"Okarun\" Takakura",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Momo Ayase",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Supernatural"
+            ],
+            "kitsu_id": "59289",
+            "mal_id": 135496,
+            "manual_fields": [
+                "synopsis",
+                "author",
+                "genres"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_135496.jpg",
+                "cover_url": "https://media.kitsu.app/manga/59289/poster_image/a3e09c6e3599f926d33c6c54c96fd2a6.jpg",
+                "trailer": null
+            },
+            "original_title": "ダンダダン",
+            "publication_date": "2021-04-06",
+            "score": 8.63,
+            "source": "https://kitsu.app/api/edge/manga/59289",
+            "status": "Publishing",
+            "synopsis": "Deux adolescents confrontent leurs croyances aux extraterrestres et aux phénomènes surnaturels.",
+            "title": "Dandadan"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Naoya Matsumoto",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Kafka Hibino",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Mina Ashiro",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Reno Ichikawa",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Sci-Fi"
+            ],
+            "mal_id": 127907,
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_127907.jpg",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx120760-MtXvMgujLBpe.jpg",
+                "trailer": null
+            },
+            "original_title": "怪獣8号",
+            "publication_date": "2020",
+            "score": 7.95,
+            "status": null,
+            "synopsis": "Un employé chargé de nettoyer les restes de monstres acquiert lui-même leurs pouvoirs.",
+            "title": "Kaiju No. 8"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Muneyuki Kaneshiro, Yusuke Nomura",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Yoichi Isagi",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Meguru Bachira",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Rin Itoshi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Sports"
+            ],
+            "kitsu_id": "53928",
+            "mal_id": 114745,
+            "manual_fields": [
+                "synopsis",
+                "author",
+                "characters"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_114745.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/53928/original.jpg",
+                "trailer": null
+            },
+            "original_title": "ブルーロック",
+            "publication_date": "2018-08-01",
+            "score": 8.58,
+            "source": "https://kitsu.app/api/edge/manga/53928",
+            "status": "Publishing",
+            "synopsis": "De jeunes attaquants participent à un programme de football extrêmement compétitif.",
+            "title": "Blue Lock"
+        },
+        {
+            "alternative_titles": [
+                "Na Honjaman Level Up"
+            ],
+            "author": "Chugong, DUBU",
+            "chapters": 201,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Sung Jinwoo",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Cha Hae-In",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Fantasy"
+            ],
+            "kitsu_id": "54114",
+            "mal_id": 121496,
+            "manual_fields": [
+                "synopsis",
+                "author",
+                "genres",
+                "characters"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_121496.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/54114/original.jpg",
+                "trailer": null
+            },
+            "original_title": "俺だけレベルアップな件",
+            "publication_date": "2018-03-04",
+            "score": 8.66,
+            "source": "https://kitsu.app/api/edge/manga/54114",
+            "status": "Finished",
+            "synopsis": "Un chasseur réputé faible obtient un pouvoir qui lui permet de progresser seul.",
+            "title": "Solo Leveling"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Satoru Nii",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Haruka Sakura",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Hayato Suo",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "School"
+            ],
+            "mal_id": 117195,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": null,
+                "cover_url": null,
+                "trailer": null
+            },
+            "original_title": "WIND BREAKER",
+            "publication_date": "2021",
+            "score": 8.12,
+            "status": "Publishing",
+            "synopsis": "Un lycéen bagarreur rejoint une école dont les élèves protègent leur quartier.",
+            "title": "Wind Breaker"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yuto Suzuki",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Taro Sakamoto",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Shin Asakura",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy"
+            ],
+            "mal_id": 131334,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_131334.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx125828-p78Z8SflkfmO.jpg",
+                "trailer": null
+            },
+            "original_title": "SAKAMOTO DAYS",
+            "publication_date": "2020",
+            "score": 8.51,
+            "status": "Publishing",
+            "synopsis": "Un ancien assassin tente de préserver sa vie familiale face à son passé.",
+            "title": "Sakamoto Days"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Kei Urana",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Rudo",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Enjin",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Fantasy"
+            ],
+            "mal_id": 144180,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_144180.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx144946-cscic3n2SwdY.jpg",
+                "trailer": null
+            },
+            "original_title": "ガチアクタ",
+            "publication_date": "2022",
+            "score": 8.35,
+            "status": "Publishing",
+            "synopsis": "Accusé injustement, Rudo est jeté dans un monde de déchets où il découvre de nouveaux pouvoirs.",
+            "title": "Gachiakuta"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Takeru Hokazono",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Chihiro Rokuhira",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Shiba",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Fantasy"
+            ],
+            "kitsu_id": "69379",
+            "mal_id": 162479,
+            "manual_fields": [
+                "synopsis",
+                "author",
+                "genres",
+                "characters"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_162479.jpg",
+                "cover_url": "https://media.kitsu.app/manga/69379/poster_image/8feae6180fbf1e546537179051a752ed.jpg",
+                "trailer": null
+            },
+            "original_title": "カグラバチ",
+            "publication_date": "2023-09-18",
+            "score": 8.45,
+            "source": "https://kitsu.app/api/edge/manga/69379",
+            "status": "Publishing",
+            "synopsis": "Chihiro poursuit les responsables de la mort de son père et recherche des sabres enchantés.",
+            "title": "Kagurabachi"
+        },
+        {
+            "alternative_titles": [],
+            "author": "George Morikawa",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Masaru Aoki",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Manabu Itagaki",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Genji Kamogawa",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Tatsuya Kimura",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Ippo Makunouchi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Drama",
+                "Sports"
+            ],
+            "kitsu_id": "23",
+            "mal_id": 7,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_7.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/23/original.jpg",
+                "trailer": null
+            },
+            "original_title": "はじめの一歩",
+            "publication_date": "1989-09-27",
+            "score": 8.76,
+            "source": "https://kitsu.app/api/edge/manga/23",
+            "status": "Publishing",
+            "synopsis": "Ippo découvre la boxe et travaille pour devenir un combattant accompli.",
+            "title": "Hajime no Ippo"
+        },
+        {
+            "alternative_titles": [
+                "BECK: Mongolian Chop Squad"
+            ],
+            "author": "Harold Sakuishi",
+            "chapters": 103,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Tsunemi Chiba",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Ryuusuke Minami",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Maho Minami",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Yuuji Sakurai",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Yoshiyuki Taira",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Drama",
+                "Romance",
+                "Slice of Life",
+                "Music"
+            ],
+            "kitsu_id": "354",
+            "mal_id": 145,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_145.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/354/original.jpg",
+                "trailer": null
+            },
+            "original_title": "BECK",
+            "publication_date": "2000-02-17",
+            "score": 8.68,
+            "source": "https://kitsu.app/api/edge/manga/354",
+            "status": "Finished",
+            "synopsis": "Un adolescent découvre le rock et rejoint un groupe de musique.",
+            "title": "Beck"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Ai Yazawa",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Nana Osaki",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Nana Komatsu",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Romance"
+            ],
+            "mal_id": 28,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_28.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30028-VJqBC1ar6AxE.png",
+                "trailer": null
+            },
+            "original_title": "NANA",
+            "publication_date": "2000",
+            "score": 8.82,
+            "status": "Hiatus",
+            "synopsis": "Deux jeunes femmes portant le même prénom se rencontrent et partagent leur vie à Tokyo.",
+            "title": "Nana"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Natsuki Takaya",
+            "chapters": 136,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Tohru Honda",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Yuki Souma",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Kyou Souma",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Drama",
+                "Supernatural",
+                "Romance",
+                "School"
+            ],
+            "kitsu_id": "267",
+            "mal_id": 102,
+            "manual_fields": [
+                "synopsis",
+                "author"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_102.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/267/original.jpg",
+                "trailer": null
+            },
+            "original_title": "フルーツバスケット",
+            "publication_date": "1998-07-18",
+            "score": 8.62,
+            "source": "https://kitsu.app/api/edge/manga/267",
+            "status": "Finished",
+            "synopsis": "Tohru découvre le secret surnaturel de la famille Soma et se lie à ses membres.",
+            "title": "Fruits Basket"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Katsuhiro Otomo",
+            "chapters": 120,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Shotaro Kaneda",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Tetsuo Shima",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Sci-Fi"
+            ],
+            "mal_id": 664,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_664.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30664-JJq9tosQvlpW.jpg",
+                "trailer": null
+            },
+            "original_title": "AKIRA",
+            "publication_date": "1982",
+            "score": 8.72,
+            "status": "Finished",
+            "synopsis": "Dans Neo-Tokyo, des adolescents sont entraînés dans une crise liée à des pouvoirs psychiques.",
+            "title": "Akira"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Hitoshi Iwaaki",
+            "chapters": 64,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Shinichi Izumi",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Migi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Drama",
+                "Sci-Fi",
+                "Horror",
+                "Psychological",
+                "Thriller"
+            ],
+            "kitsu_id": "906",
+            "mal_id": 401,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_401.png",
+                "cover_url": "https://media.kitsu.app/manga/906/poster_image/1c664d51827d89a6bb7394e53d7a15e3.png",
+                "trailer": null
+            },
+            "original_title": "寄生獣",
+            "publication_date": "1989-11-22",
+            "score": 8.59,
+            "source": "https://kitsu.app/api/edge/manga/906",
+            "status": "Finished",
+            "synopsis": "Shinichi cohabite avec un parasite extraterrestre et affronte d'autres créatures de son espèce.",
+            "title": "Kiseijuu (Parasyte)"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Makoto Yukimura",
+            "chapters": 27,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Fee Carmichael",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Hachirouta Hoshino",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Yuri Mihalkov",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Ai Tanabe",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Sci-Fi",
+                "Space",
+                "Slice of Life",
+                "Psychological",
+                "Thriller"
+            ],
+            "kitsu_id": "1091",
+            "mal_id": 481,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_481.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/1091/original.jpg",
+                "trailer": null
+            },
+            "original_title": "プラネテス ΠΛΑΝΗΤΕΣ",
+            "publication_date": "2001-01-23",
+            "score": 8.49,
+            "source": "https://kitsu.app/api/edge/manga/1091",
+            "status": "Finished",
+            "synopsis": "Des éboueurs de l'espace poursuivent leurs rêves dans un futur marqué par la conquête spatiale.",
+            "title": "Planetes"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Mizuho Kusanagi",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Yona",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Hak",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Adventure",
+                "Fantasy",
+                "Romance"
+            ],
+            "mal_id": 21525,
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_21525.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx51525-wZ1AjkbXrKns.png",
+                "trailer": null
+            },
+            "original_title": "暁のヨナ",
+            "publication_date": "2009",
+            "score": 8.83,
+            "status": null,
+            "synopsis": "Une princesse chassée de son palais parcourt son royaume pour trouver des alliés.",
+            "title": "Akatsuki no Yona"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Io Sakisaka",
+            "chapters": 53,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Kou Mabuchi",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Futaba Yoshioka",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Drama",
+                "Romance",
+                "Slice of Life",
+                "School"
+            ],
+            "kitsu_id": "16550",
+            "mal_id": 24294,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_24294.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/16550/original.jpg",
+                "trailer": null
+            },
+            "original_title": "アオハライド AO―HARU―RIDE",
+            "publication_date": "2011-01-13",
+            "score": 8.16,
+            "source": "https://kitsu.app/api/edge/manga/16550",
+            "status": "Finished",
+            "synopsis": "Futaba retrouve un ancien amour et tente de comprendre ce qui les a séparés.",
+            "title": "Ao Haru Ride"
+        },
+        {
+            "alternative_titles": [
+                "Maid-Sama!"
+            ],
+            "author": "Hiro Fujiwara",
+            "chapters": 94,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Misaki Ayuzawa",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Takumi Usui",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Romance",
+                "School"
+            ],
+            "kitsu_id": "6182",
+            "mal_id": 2921,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_2921.jpg",
+                "cover_url": "https://media.kitsu.app/manga/6182/poster_image/af0e2de7ee26e2c3256dc3f3f3d0be96.jpg",
+                "trailer": null
+            },
+            "original_title": "会長はメイド様！",
+            "publication_date": "2005-12-24",
+            "score": 8.47,
+            "source": "https://kitsu.app/api/edge/manga/6182",
+            "status": "Finished",
+            "synopsis": "Une présidente du conseil des élèves cache son travail dans un café à thème.",
+            "title": "Kaichou wa Maid-sama!"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Karuho Shiina",
+            "chapters": 125,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Sawako Kuronuma",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Shota Kazehaya",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Romance",
+                "School"
+            ],
+            "mal_id": 3378,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_3378.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx33378-G9sHqsJryoP2.jpg",
+                "trailer": null
+            },
+            "original_title": "君に届け",
+            "publication_date": "2005",
+            "score": 8.39,
+            "status": "Finished",
+            "synopsis": "Une lycéenne timide apprend à nouer des amitiés et à exprimer ses sentiments.",
+            "title": "Kimi ni Todoke"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Shinichi Sakamoto, Yoshio Nabeta",
+            "chapters": 170,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Buntaro Mori",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Sports",
+                "Drama",
+                "Psychological"
+            ],
+            "mal_id": 7375,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_7375.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx37375-wkgev4kXhamw.png",
+                "trailer": null
+            },
+            "original_title": "孤高の人",
+            "publication_date": "2007",
+            "score": 8.93,
+            "status": "Finished",
+            "synopsis": "Un jeune homme solitaire se passionne pour l'escalade et repousse ses limites.",
+            "title": "The Climber (Kokou no Hito)"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Katsura Ise, Takuma Yokota",
+            "chapters": 31,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Kakeru Kurosawa",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Psychological"
+            ],
+            "mal_id": 8967,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_8967.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx38967-OudN4nABIzKF.jpg",
+                "trailer": null
+            },
+            "original_title": "オナニーマスター黒沢",
+            "publication_date": "2007",
+            "score": 8.57,
+            "status": "Finished",
+            "synopsis": "Un adolescent isolé doit affronter les conséquences de ses actes et apprendre à changer.",
+            "title": "Ketika (Onanie Master Kurosawa)"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yuki Urushibara",
+            "chapters": 50,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Ginko",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Mystery",
+                "Supernatural",
+                "Fantasy",
+                "Historical"
+            ],
+            "kitsu_id": "940",
+            "mal_id": 418,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_418.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/940/original.jpg",
+                "trailer": null
+            },
+            "original_title": "蟲師",
+            "publication_date": "1999-01-01",
+            "score": 8.79,
+            "source": "https://kitsu.app/api/edge/manga/940",
+            "status": "Finished",
+            "synopsis": "Ginko voyage pour étudier des formes de vie mystérieuses appelées mushi.",
+            "title": "Mushishi"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Hitoshi Ashinano",
+            "chapters": 142,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Alpha Hatsuseno",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Sci-Fi",
+                "Mystery",
+                "Supernatural",
+                "Slice of Life"
+            ],
+            "kitsu_id": "17",
+            "mal_id": 4,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_4.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/17/original.jpg",
+                "trailer": null
+            },
+            "original_title": "ヨコハマ買い出し紀行",
+            "publication_date": "1994-04-25",
+            "score": 8.74,
+            "source": "https://kitsu.app/api/edge/manga/17",
+            "status": "Finished",
+            "synopsis": "Une androïde tient un café dans un monde où la civilisation humaine décline lentement.",
+            "title": "Yokohama Kaidashi Kikou"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Norihiro Yagi",
+            "chapters": 159,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Clare",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Raki",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Fantasy"
+            ],
+            "mal_id": 583,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_583.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30583-Ysqwu8uryIUX.png",
+                "trailer": null
+            },
+            "original_title": "CLAYMORE",
+            "publication_date": "2001",
+            "score": 8.38,
+            "status": "Finished",
+            "synopsis": "Des guerrières hybrides combattent des monstres qui menacent les humains.",
+            "title": "Claymore"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Isin Nisio, VOFAN",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Koyomi Araragi",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Nadeko Sengoku",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Mayoi Hachikuji",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Suruga Kanbaru",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Tsubasa Hanekawa",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Mystery",
+                "Supernatural",
+                "Romance",
+                "Vampire"
+            ],
+            "kitsu_id": "25187",
+            "mal_id": 14893,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": null,
+                "cover_url": null,
+                "trailer": null
+            },
+            "original_title": "〈物語〉シリーズ ファーストシーズン",
+            "publication_date": "2006-11-01",
+            "score": 8.85,
+            "source": "https://kitsu.app/api/edge/manga/25187",
+            "status": "Finished",
+            "synopsis": "Koyomi Araragi rencontre des jeunes filles confrontées à des phénomènes surnaturels.",
+            "title": "Monogatari Series: First Season"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Hideaki Sorachi",
+            "chapters": 709,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Gintoki Sakata",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Shinpachi Shimura",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Kagura",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Sci-Fi"
+            ],
+            "mal_id": 44,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_44.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30044-vPmoz3vTPvZs.jpg",
+                "trailer": null
+            },
+            "original_title": "銀魂",
+            "publication_date": "2003",
+            "score": 8.65,
+            "status": "Finished",
+            "synopsis": "Un samouraï accepte des petits travaux dans un Japon transformé par des extraterrestres.",
+            "title": "Gintama"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Nobuhiro Watsuki",
+            "chapters": 259,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Kenshin Himura",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Kaoru Kamiya",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Historical"
+            ],
+            "mal_id": 22,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_22.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30022-jxTlViun1o10.jpg",
+                "trailer": null
+            },
+            "original_title": "るろうに剣心",
+            "publication_date": "1994",
+            "score": 8.31,
+            "status": "Finished",
+            "synopsis": "Un ancien assassin devenu vagabond cherche à protéger les autres sans tuer.",
+            "title": "Rurouni Kenshin"
+        },
+        {
+            "alternative_titles": [
+                "Yuu☆Yuu☆Hakusho"
+            ],
+            "author": "Yoshihiro Togashi",
+            "chapters": 175,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Botan",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Hiei",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Kurama",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Kazuma Kuwabara",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Yuusuke Urameshi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Drama",
+                "Supernatural"
+            ],
+            "kitsu_id": "138",
+            "mal_id": 53,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_53.jpg",
+                "cover_url": "https://media.kitsu.app/manga/138/poster_image/135beebe98e13dd7d395c120aa55eeff.jpg",
+                "trailer": null
+            },
+            "original_title": "幽☆遊☆白書",
+            "publication_date": "1990-11-20",
+            "score": 8.36,
+            "source": "https://kitsu.app/api/edge/manga/138",
+            "status": "Finished",
+            "synopsis": "Yusuke devient détective du monde spirituel après sa mort et son retour à la vie.",
+            "title": "Yu Yu Hakusho"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Rumiko Takahashi",
+            "chapters": 558,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Inuyasha",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Kagome Higurashi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Adventure",
+                "Fantasy",
+                "Romance"
+            ],
+            "mal_id": 676,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_676.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30676-kQTOiNRyKwqL.jpg",
+                "trailer": null
+            },
+            "original_title": "犬夜叉",
+            "publication_date": "1996",
+            "score": 8.04,
+            "status": "Finished",
+            "synopsis": "Une adolescente voyage dans le Japon féodal et recherche les fragments d'un joyau magique.",
+            "title": "Inuyasha"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Hiro Mashima",
+            "chapters": 545,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Natsu Dragneel",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Lucy Heartfilia",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Fantasy"
+            ],
+            "mal_id": 74,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": null,
+                "cover_source": "AniList",
+                "cover_url": null,
+                "trailer": null
+            },
+            "original_title": "FAIRY TAIL",
+            "publication_date": "2006",
+            "score": 7.57,
+            "status": "Finished",
+            "synopsis": "Une jeune magicienne rejoint une guilde et part en mission avec ses nouveaux amis.",
+            "title": "Fairy Tail"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Hiroya Oku",
+            "chapters": 383,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Kei Kurono",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Masaru Kato",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Sci-Fi",
+                "Horror"
+            ],
+            "mal_id": 564,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_564.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30564-RbyFbLzbnKea.jpg",
+                "trailer": null
+            },
+            "original_title": "GANTZ",
+            "publication_date": "2000",
+            "score": 8.14,
+            "status": "Finished",
+            "synopsis": "Des personnes mortes sont contraintes de participer à des missions dangereuses.",
+            "title": "Gantz"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Tsugumi Ohba, Takeshi Obata",
+            "chapters": 176,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Moritaka Mashiro",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Akito Takagi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Comedy"
+            ],
+            "mal_id": 6444,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": null,
+                "cover_source": "AniList",
+                "cover_url": null,
+                "trailer": null
+            },
+            "original_title": "バクマン。",
+            "publication_date": "2008",
+            "score": 8.53,
+            "status": "Finished",
+            "synopsis": "Deux adolescents s'associent pour devenir auteurs de manga professionnels.",
+            "title": "Bakuman."
+        },
+        {
+            "alternative_titles": [],
+            "author": "Adachitoka",
+            "chapters": 109,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Yato",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Hiyori Iki",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Yukine",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Supernatural"
+            ],
+            "mal_id": 24692,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_24692.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx54692-3vWUzvrCyArN.png",
+                "trailer": null
+            },
+            "original_title": "ノラガミ",
+            "publication_date": "2010",
+            "score": 8.33,
+            "status": "Finished",
+            "synopsis": "Un dieu sans sanctuaire accepte des missions et rencontre une jeune fille liée au monde des esprits.",
+            "title": "Noragami"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yayoiso",
+            "chapters": 238,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Arata Kaizaki",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Chizuru Hishiro",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Romance",
+                "School"
+            ],
+            "mal_id": 78523,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_78523.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx85849-TYAa7nhwSvbx.jpg",
+                "trailer": null
+            },
+            "original_title": "ReLIFE",
+            "publication_date": "2013",
+            "score": 8.61,
+            "status": "Finished",
+            "synopsis": "Un adulte sans emploi retrouve temporairement l'apparence d'un lycéen pour recommencer sa vie.",
+            "title": "ReLIFE"
+        },
+        {
+            "alternative_titles": [
+                "A Silent Voice"
+            ],
+            "author": "Yoshitoki Ooima",
+            "chapters": 64,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Shouya Ishida",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Shouko Nishimiya",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Romance",
+                "School"
+            ],
+            "kitsu_id": "16554",
+            "mal_id": 56805,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_56805.png",
+                "cover_url": "https://media.kitsu.app/manga/16554/poster_image/bbc5c3db90a34e88cf800598d835baa2.jpg",
+                "trailer": null
+            },
+            "original_title": "聲の形",
+            "publication_date": "2013-08-07",
+            "score": 8.86,
+            "source": "https://kitsu.app/api/edge/manga/16554",
+            "status": "Finished",
+            "synopsis": "Un ancien harceleur cherche à réparer le mal causé à une camarade sourde.",
+            "title": "Koe no Katachi"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Sugaru Miaki, Shouichi Taguchi",
+            "chapters": 18,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Kusunoki",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Miyagi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Romance"
+            ],
+            "mal_id": 100448,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_100448.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx97553-vqJj5DFS8v2p.jpg",
+                "trailer": null
+            },
+            "original_title": "寿命を買い取ってもらった。一年につき、一万円で。",
+            "publication_date": "2016",
+            "score": 8.78,
+            "status": "Finished",
+            "synopsis": "Un jeune homme vend une partie de sa durée de vie et reconsidère ce qui compte pour lui.",
+            "title": "Jumyou wo Kaitotte Moratta"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Ryoko Kui",
+            "chapters": 97,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Laios",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Marcille",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Chilchuck",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Senshi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Adventure",
+                "Fantasy",
+                "Comedy"
+            ],
+            "mal_id": 85781,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_85781.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86082-MXizJxzbijdd.jpg",
+                "trailer": null
+            },
+            "original_title": "ダンジョン飯",
+            "publication_date": "2014",
+            "score": 8.89,
+            "status": "Finished",
+            "synopsis": "Des aventuriers explorent un donjon en cuisinant les monstres qu'ils rencontrent.",
+            "title": "Dungeon Meshi"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Akihito Tsukushi",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Riko",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Reg",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Nanachi",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Adventure",
+                "Fantasy"
+            ],
+            "mal_id": 91941,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_91941.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86551-0EzmsMZiPSu9.jpg",
+                "trailer": null
+            },
+            "original_title": "メイドインアビス",
+            "publication_date": "2012",
+            "score": 8.77,
+            "status": "Publishing",
+            "synopsis": "Une jeune exploratrice descend dans un immense gouffre à la recherche de sa mère.",
+            "title": "Made in Abyss"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Kamome Shirahama",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Coco",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Qifrey",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Fantasy",
+                "Adventure"
+            ],
+            "mal_id": 100035,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_100035.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx98263-kIeaTXrAbGkj.jpg",
+                "trailer": null
+            },
+            "original_title": "とんがり帽子のアトリエ",
+            "publication_date": "2016",
+            "score": 8.76,
+            "status": "Publishing",
+            "synopsis": "Une enfant découvre le secret de la magie et devient apprentie sorcière.",
+            "title": "Tongari Boushi no Atelier"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Paru Itagaki",
+            "chapters": 196,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Legoshi",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Haru",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Louis",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "Romance"
+            ],
+            "mal_id": 103701,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_103701.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx98587-useiMvZ0nfya.png",
+                "trailer": null
+            },
+            "original_title": "BEASTARS",
+            "publication_date": "2016",
+            "score": 8.32,
+            "status": "Finished",
+            "synopsis": "Dans une société d'animaux anthropomorphes, un loup lutte contre ses instincts et ses préjugés.",
+            "title": "Beastars"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Satoru Noda",
+            "chapters": 314,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Saichi Sugimoto",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Asirpa",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Adventure",
+                "Historical",
+                "Action"
+            ],
+            "mal_id": 85968,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_85968.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86559-Y4xDmoz4ud43.jpg",
+                "trailer": null
+            },
+            "original_title": "ゴールデンカムイ",
+            "publication_date": "2014",
+            "score": 8.81,
+            "status": "Finished",
+            "synopsis": "Un vétéran et une jeune Aïnoue recherchent un trésor caché à Hokkaido.",
+            "title": "Golden Kamuy"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Tsubasa Yamaguchi",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Yatora Yaguchi",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Ryuji Ayukawa",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Drama",
+                "School"
+            ],
+            "mal_id": 107931,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_107931.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx107237-tyQXghsKmE0t.jpg",
+                "trailer": null
+            },
+            "original_title": "ブルーピリオド",
+            "publication_date": "2017",
+            "score": 8.48,
+            "status": "Publishing",
+            "synopsis": "Un lycéen découvre la peinture et prépare un concours d'entrée en école d'art.",
+            "title": "Blue Period"
+        },
+        {
+            "alternative_titles": [],
+            "author": null,
+            "chapters": 16,
+            "characters": [],
+            "genres": [],
+            "identity_note": "Possible confusion avec 21st Century Boys (16 chapitres); identité non confirmée.",
+            "mal_id": 107237,
+            "media": {
+                "audio": null,
+                "cover": null,
+                "cover_url": null,
+                "trailer": null
+            },
+            "original_title": null,
+            "publication_date": null,
+            "score": 8.2,
+            "status": null,
+            "synopsis": null,
+            "title": "20th Century Boys: Uchuujin"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Tomohito Oda",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Shoko Komi",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Hitohito Tadano",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Romance",
+                "School"
+            ],
+            "mal_id": 99007,
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_99007.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx97852-M7vlc2OGR2gp.jpg",
+                "trailer": null
+            },
+            "original_title": "古見さんは、コミュ症です。",
+            "publication_date": "2016",
+            "score": 7.98,
+            "status": null,
+            "synopsis": "Une lycéenne ayant du mal à communiquer tente de se faire cent amis.",
+            "title": "Komi-san wa Comyushou desu"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Nanashi",
+            "chapters": 154,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Hayase Nagatoro",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Naoto Hachioji",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Comedy",
+                "Romance",
+                "School"
+            ],
+            "mal_id": 110737,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_110737.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx100664-uzN5998CDxPJ.jpg",
+                "trailer": null
+            },
+            "original_title": "イジらないで、長瀞さん",
+            "publication_date": "2017",
+            "score": 7.76,
+            "status": "Finished",
+            "synopsis": "Une lycéenne taquine régulièrement un élève timide avec lequel elle se rapproche.",
+            "title": "Ijiranaide Nagatoro-san"
+        },
+        {
+            "alternative_titles": [
+                "My Dress-Up Darling"
+            ],
+            "author": "Shinichi Fukuda",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Marin Kitagawa",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Romance",
+                "Slice of Life",
+                "School"
+            ],
+            "kitsu_id": "41006",
+            "mal_id": 112268,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_112268.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/41006/original.jpg",
+                "trailer": null
+            },
+            "original_title": "その着せ替え人形〈ビスク・ドール〉は恋をする",
+            "publication_date": "2018-01-19",
+            "score": 8.25,
+            "source": "https://kitsu.app/api/edge/manga/41006",
+            "status": "Finished",
+            "synopsis": "Un passionné de poupées traditionnelles aide une camarade à réaliser ses costumes de cosplay.",
+            "title": "Sono Bisque Doll wa Koi wo Suru"
+        },
+        {
+            "alternative_titles": [],
+            "author": "HERO, Daisuke Hagiwara",
+            "chapters": 142,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Kyoko Hori",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Izumi Miyamura",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Romance",
+                "Comedy",
+                "School"
+            ],
+            "mal_id": 42451,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_42451.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx72451-vVXtRwyttjGG.png",
+                "trailer": null
+            },
+            "original_title": "ホリミヤ",
+            "publication_date": "2011",
+            "score": 8.44,
+            "status": "Finished",
+            "synopsis": "Deux lycéens découvrent leurs personnalités cachées en dehors de l'école.",
+            "title": "Horimiya"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Fujita",
+            "chapters": 86,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Narumi Momose",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Hirotaka Nifuji",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Romance",
+                "Comedy"
+            ],
+            "mal_id": 89087,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_89087.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86717-S7z7uizfTfEu.png",
+                "trailer": null
+            },
+            "original_title": "ヲタクに恋は難しい",
+            "publication_date": "2014",
+            "score": 8.34,
+            "status": "Finished",
+            "synopsis": "Des collègues passionnés de jeux et de mangas tentent de concilier loisirs et vie amoureuse.",
+            "title": "Wotaku ni Koi wa Muzukashii"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Atsushi Ookubo",
+            "chapters": 117,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Black☆Star",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Maka Albarn",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Death the Kid",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Soul Eater Evans",
+                    "role": "main"
+                },
+                {
+                    "id": 5,
+                    "name": "Tsubaki Nakatsukasa",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Supernatural",
+                "Fantasy",
+                "Ecchi"
+            ],
+            "kitsu_id": "1984",
+            "mal_id": 908,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_908.jpg",
+                "cover_url": "https://media.kitsu.app/manga/1984/poster_image/5b7a167c110bbdaadc4b623c9821c028.jpg",
+                "trailer": null
+            },
+            "original_title": "SOUL EATER",
+            "publication_date": "2004-06-22",
+            "score": 8.13,
+            "source": "https://kitsu.app/api/edge/manga/1984",
+            "status": "Finished",
+            "synopsis": "Des élèves apprennent à combattre les forces maléfiques avec des partenaires capables de se transformer en armes.",
+            "title": "Soul Eater"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Atsushi Ohkubo",
+            "chapters": 304,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Shinra Kusakabe",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Arthur Boyle",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Supernatural"
+            ],
+            "mal_id": 91037,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_91037.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx86310-OraykJ8bRNTr.jpg",
+                "trailer": null
+            },
+            "original_title": "炎炎ノ消防隊",
+            "publication_date": "2015",
+            "score": 7.89,
+            "status": "Finished",
+            "synopsis": "Un jeune pompier doté de pouvoirs enquête sur des combustions humaines mystérieuses.",
+            "title": "Fire Force (Enen no Shouboutai)"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Hajime Komoto",
+            "chapters": 162,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Mash Burnedead",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Finn Ames",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Fantasy"
+            ],
+            "mal_id": 124085,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_124085.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx114960-pivAwNQDdiBa.jpg",
+                "trailer": null
+            },
+            "original_title": "マッシュル-MASHLE-",
+            "publication_date": "2020",
+            "score": 7.85,
+            "status": "Finished",
+            "synopsis": "Dans un monde dominé par la magie, un garçon sans pouvoirs compte sur sa force physique.",
+            "title": "Mashle"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yoshifumi Tozuka",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Andy",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Fuuko Izumo",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Supernatural"
+            ],
+            "mal_id": 123956,
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_123956.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx114791-Rj07uWUnsgLY.jpg",
+                "trailer": null
+            },
+            "original_title": "アンデッドアンラック",
+            "publication_date": "2020",
+            "score": 8.18,
+            "status": null,
+            "synopsis": "Un immortel rencontre une jeune femme capable de provoquer la malchance.",
+            "title": "Undead Unluck"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yuji Kaku",
+            "chapters": 127,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Gabimaru",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Sagiri Yamada Asaemon",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Fantasy"
+            ],
+            "mal_id": 112318,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_112318.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx100994-f6CMjiQQNVeS.png",
+                "trailer": null
+            },
+            "original_title": "地獄楽",
+            "publication_date": "2018",
+            "score": 8.32,
+            "status": "Finished",
+            "synopsis": "Un condamné explore une île dangereuse pour trouver un élixir d'immortalité.",
+            "title": "Hell's Paradise (Jigokuraku)"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Shinya Umemura, Takumi Fukui, Ajichika",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Brunhilde",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Goll",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Fantasy"
+            ],
+            "mal_id": 110485,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_110485.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx107098-zjO64Bc3Nrm5.jpg",
+                "trailer": null
+            },
+            "original_title": "終末のワルキューレ",
+            "publication_date": "2017",
+            "score": 8.22,
+            "status": "Publishing",
+            "synopsis": "Des représentants de l'humanité affrontent les dieux pour décider du sort des humains.",
+            "title": "Record of Ragnarok"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Yabako Sandrovich, Daromeon",
+            "chapters": 237,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Ohma Tokita",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Kazuo Yamashita",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Martial Arts"
+            ],
+            "mal_id": 72025,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_72025.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86265-TyETC1VA9qWd.jpg",
+                "trailer": null
+            },
+            "original_title": "ケンガンアシュラ",
+            "publication_date": "2012",
+            "score": 8.37,
+            "status": "Finished",
+            "synopsis": "Des entreprises règlent leurs rivalités par des combats entre champions.",
+            "title": "Kengan Ashura"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Keisuke Itagaki",
+            "chapters": 371,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Baki Hanma",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Yujiro Hanma",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Martial Arts"
+            ],
+            "mal_id": 11425,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_11425.png",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx41425-h4goOXcXI7yY.png",
+                "trailer": null
+            },
+            "original_title": "グラップラー刃牙",
+            "publication_date": "1991",
+            "score": 7.84,
+            "status": "Finished",
+            "synopsis": "Un jeune combattant s'entraîne pour surpasser son père.",
+            "title": "Baki the Grappler"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Katsura Hoshino",
+            "chapters": null,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Allen Walker",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Lenalee Lee",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Fantasy"
+            ],
+            "mal_id": 24,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_24.jpg",
+                "cover_source": "AniList",
+                "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30024-UUUz8xxkt8pc.jpg",
+                "trailer": null
+            },
+            "original_title": "D.Gray-man",
+            "publication_date": "2004",
+            "score": 8.28,
+            "status": "Publishing",
+            "synopsis": "Un jeune exorciste rejoint une organisation qui combat des armes démoniaques.",
+            "title": "D.Gray-man"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Akira Amano",
+            "chapters": 409,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Tsunayoshi Sawada",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Reborn",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy"
+            ],
+            "mal_id": 175,
+            "manual_fields": [
+                "status"
+            ],
+            "media": {
+                "audio": null,
+                "cover": null,
+                "cover_source": "AniList",
+                "cover_url": null,
+                "trailer": null
+            },
+            "original_title": "家庭教師ヒットマンREBORN!",
+            "publication_date": "2004",
+            "score": 8.24,
+            "status": "Finished",
+            "synopsis": "Un adolescent maladroit reçoit l'aide d'un tueur à gages pour devenir chef de famille mafieuse.",
+            "title": "Katekyo Hitman Reborn!"
+        },
+        {
+            "alternative_titles": [],
+            "author": "Shinobu Ohtaka",
+            "chapters": 369,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Aladdin",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Morgiana",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Alibaba Saluja",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Adventure",
+                "Magic",
+                "Fantasy"
+            ],
+            "kitsu_id": "25108",
+            "mal_id": 14790,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_14790.jpg",
+                "cover_url": "https://media.kitsu.app/manga/poster_images/25108/original.jpg",
+                "trailer": null
+            },
+            "original_title": "マギ",
+            "publication_date": "2009-06-03",
+            "score": 8.35,
+            "source": "https://kitsu.app/api/edge/manga/25108",
+            "status": "Finished",
+            "synopsis": "Aladdin et ses amis explorent des donjons et découvrent les conflits qui agitent leur monde.",
+            "title": "Magi: The Labyrinth of Magic"
+        },
+        {
+            "alternative_titles": [
+                "Assassination Classroom"
+            ],
+            "author": "Yuusei Matsui",
+            "chapters": 187,
+            "characters": [
+                {
+                    "id": 1,
+                    "name": "Nagisa Shiota",
+                    "role": "main"
+                },
+                {
+                    "id": 2,
+                    "name": "Karma Akabane",
+                    "role": "main"
+                },
+                {
+                    "id": 3,
+                    "name": "Kaede Kayano",
+                    "role": "main"
+                },
+                {
+                    "id": 4,
+                    "name": "Koro-sensei",
+                    "role": "main"
+                }
+            ],
+            "enrichment_review": "manual_draft_unverified",
+            "genres": [
+                "Action",
+                "Comedy",
+                "Sci-Fi",
+                "Supernatural",
+                "Psychological",
+                "School"
+            ],
+            "kitsu_id": "19682",
+            "mal_id": 39883,
+            "manual_fields": [
+                "synopsis"
+            ],
+            "media": {
+                "audio": null,
+                "cover": "assets/images/manga_39883.png",
+                "cover_url": "https://media.kitsu.app/manga/19682/poster_image/7ad35a6ecce932cd1a786308af9b85ba.png",
+                "trailer": null
+            },
+            "original_title": "暗殺教室",
+            "publication_date": "2012-07-02",
+            "score": 8.38,
+            "source": "https://kitsu.app/api/edge/manga/19682",
+            "status": "Finished",
+            "synopsis": "Une classe doit apprendre à éliminer son professeur surnaturel avant la destruction annoncée de la Terre.",
+            "title": "Ansatsu Kyoushitsu"
+        }
+    ]
+}
